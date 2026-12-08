@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocketly — Power your life with one wallet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css ">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+
+<main id="auth" hidden></main>
+
+<div id="app" hidden>
+  <header class="top">
+    <a class="brand" href="#/">
+      <svg class="brand-logo" viewBox="0 0 36 36" aria-hidden="true">
+        <defs>
+          <linearGradient id="pkt-grad-a" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#a3e635"/>
+            <stop offset="100%" stop-color="#15803d"/>
+          </linearGradient>
+          <linearGradient id="pkt-grad-b" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#0a3b1e"/>
+            <stop offset="100%" stop-color="#22c55e"/>
+          </linearGradient>
+        </defs>
+        <path d="M6 4h16c5.5 0 9 3.2 9 8.2S27.5 20.5 22 20.5h-7v11.5L6 26V4z" fill="url(#pkt-grad-a)"/>
+        <path d="M15 11h6.2c2.2 0 3.6 1.2 3.6 3s-1.4 3-3.6 3H15v-6z" fill="#f6f8f5"/>
+        <path d="M6 26l9-5.5V32L6 26z" fill="url(#pkt-grad-b)"/>
+      </svg>
+      <span>pocketly</span>
+    </a>
+    <div class="top-actions">
+      <button class="icon-pill" data-act="notifications" aria-label="Notifications" title="Recent alerts">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      </button>
+      <button class="ghost btn-sm" data-act="logout" aria-label="Log out of Pocketly">Log out</button>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabs" aria-label="Primary">
+    <a href="#/" data-r="home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#/history" data-r="history">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="3" height="10" rx="1"/><rect x="10.5" y="5" width="3" height="15" rx="1"/><rect x="17" y="13" width="3" height="7" rx="1"/></svg>
+      <span>Transactions</span>
+    </a>
+    <a href="#/receive" data-r="receive">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg>
+      <span>Card &amp; QR</span>
+    </a>
+    <a href="#/profile" data-r="profile">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.8 3.6-6 8-6s8 2.2 8 6"/></svg>
+      <span>Profile</span>
+    </a>
+  </nav>
+</div>
+
+<dialog id="modal" aria-live="polite"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+</body>
+</html>
