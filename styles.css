@@ -906,26 +906,30 @@ dd {
   .chart-bar-out { background: var(--lime); }
 }
 
-.scan-btn {
-    display: inline-flex;
+.circle-actions > .scan-btn {
+    all: unset;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
+    gap: 0.4rem;
+
     width: 100%;
-    min-height: 44px;
-    padding: 0.78rem 1rem;
-    margin-top: 0.85rem;
-    background: linear-gradient(135deg, var(--green) 0%, var(--forest) 100%);
-    color: #ffffff;
-    border: 0;
-    border-radius: var(--radius-sm);
-    font: inherit;
-    font-weight: 800;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-align: center;
+
     cursor: pointer;
-    transition: filter 0.15s;
 }
 
-.scan-btn:hover {
-    filter: brightness(1.06);
+.circle-actions > .scan-btn:focus-visible {
+    outline: 3px solid var(--green-mid);
+    outline-offset: 4px;
+    border-radius: 8px;
 }
 
 /* =============================================================================
