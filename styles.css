@@ -907,10 +907,25 @@ dd {
 }
 
 .scan-btn {
-  background: none;
-  border: 0;
-  padding: 0;
-  font: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 44px;
+    padding: 0.78rem 1rem;
+    margin-top: 0.85rem;
+    background: linear-gradient(135deg, var(--green) 0%, var(--forest) 100%);
+    color: #ffffff;
+    border: 0;
+    border-radius: var(--radius-sm);
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+    transition: filter 0.15s;
+}
+
+.scan-btn:hover {
+    filter: brightness(1.06);
 }
 
 /* =============================================================================
