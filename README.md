@@ -72,6 +72,8 @@ pocketly/
 
 3. Visit `http://localhost:8080` in your browser.
 
+4. or, `https://pocketly-wallet.vercel.app/` also on the browser
+
 \---
 
 ## 🔑 Demo Accounts
