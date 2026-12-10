@@ -52,7 +52,6 @@ pocketly/
 └── Visa-Logo-PNG-Image.png  # Virtual card network logo asset
 ```
 
-> \*\*Note:\*\* Ensure the `<script src="index.js"></script>` tag is included at the bottom of `index.html` right after `qrcode.min.js`, and ensure there is no trailing space in `href="styles.css"`.
 
 
 
