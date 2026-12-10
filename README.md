@@ -60,7 +60,7 @@ pocketly/
 1. Clone or download the repository:
 
 ```bash
-   git clone https://github.com/your-username/pocketly.git
+   git clone (https://github.com/jerryjohn624/Pocketly)
    cd pocketly
    ```
 
